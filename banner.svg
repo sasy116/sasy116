@@ -1,0 +1,41 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071911" />
+      <stop offset="50%" stop-color="#0B3D24" />
+      <stop offset="100%" stop-color="#14532D" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#B8FF3B" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" rx="12" fill="url(#bg)" />
+  <rect width="1200" height="240" rx="12" fill="url(#grid)" />
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="11.5" stroke="#2E7D32" stroke-opacity="0.6" />
+
+  
+  <rect x="64" y="62" width="6" height="116" rx="3" fill="#B8FF3B" />
+
+  
+  <text x="92" y="114" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.5">
+    Salvatore Giova
+  </text>
+
+  
+  <text x="92" y="150" fill="#B8FF3B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="19" font-weight="600">
+    Network &amp; Systems Specialist  //  AI &amp; Software Engineering
+  </text>
+
+  
+  <text x="92" y="178" fill="#A7F3D0" fill-opacity="0.75" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14">
+    Linux Infrastructure · Enterprise Monitoring · Local LLMs &amp; Automation
+  </text>
+
+  
+  <rect x="955" y="96" width="180" height="48" rx="8" fill="#071911" fill-opacity="0.7" stroke="#6ED437" stroke-opacity="0.4" />
+  <circle cx="980" cy="120" r="5" fill="#B8FF3B" />
+  <text x="996" y="125" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="600">
+    @sasy116
+  </text>
+</svg>
